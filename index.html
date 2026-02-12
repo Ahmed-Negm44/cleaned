@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="c.jpg"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Ahmed Khaled Negm – Data Analyst portfolio: projects, skills, experience, and certifications."/>
+<title>Ahmed Khaled Negm — Data Analyst</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<!-- Icons (CSS only) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Poppins:wght@400;600;800&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body data-theme="dark">
+  <!-- Skip to content -->
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+    <i class="fas fa-moon" aria-hidden="true"></i>
+    <i class="fas fa-sun" aria-hidden="true"></i>
+  </button>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Primary">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="Home">AKN<span class="dot">.</span></a>
+
+      <div class="nav-menu" id="navMenu" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Mobile menu">
+        <a href="#hero" class="nav-link active" data-i18n="nav.home">Home</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a>
+        <a href="#certifications" class="nav-link" data-i18n="nav.certs">Certifications</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </div>
+
+      <!-- Right side actions -->
+      <div class="nav-actions">
+        <!-- Accent Picker -->
+        <div class="theme-picker">
+          <button class="icon-btn" id="accentBtn" aria-haspopup="true" aria-expanded="false" aria-label="Choose accent color">
+            <i class="fas fa-palette" aria-hidden="true"></i>
+          </button>
+          <div class="accent-menu" role="menu" aria-label="Accent colors">
+            <button class="accent-swatch" data-accent="green" aria-label="Green" style="--swatch:#22c55e"></button>
+            <button class="accent-swatch" data-accent="blue" aria-label="Blue" style="--swatch:#38bdf8"></button>
+            <button class="accent-swatch" data-accent="orange" aria-label="Orange" style="--swatch:#f59e0b"></button>
+            <button class="accent-swatch" data-accent="purple" aria-label="Purple" style="--swatch:#a78bfa"></button>
+          </div>
+        </div>
+
+        <!-- Language -->
+        <button id="langBtn" class="pill-btn" aria-label="Toggle language">EN</button>
+
+        <!-- Hamburger -->
+        <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="navMenu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Scrim for mobile -->
+  <div id="scrim" class="scrim" hidden aria-hidden="true"></div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="grid-overlay"></div>
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <div class="hero-text">
+          <div class="hero-label" data-i18n="hero.label">Data Analyst</div>
+          <!-- highlight one word with --accent -->
+          <h1 class="hero-title">
+            <span class="line" data-i18n="hero.name1">Ahmed Khaled</span> 
+            <span class="line accent" data-i18n="hero.name2">Negm</span>
+          </h1>
+          <p class="hero-tagline">
+            <span data-i18n="hero.tagline">
+              Transforming raw data into actionable insights through advanced analytics and compelling visualizations
+            </span>
+            <span class="cursor" aria-hidden="true"></span>
+          </p>
+
+          <!-- CTA -->
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">
+              <span data-i18n="cta.connect">Let's Connect</span>
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="https://drive.google.com/file/d/1SmQ5RJDfKtZ2K2lE3GbtdsGUV1HGzGEP/view" target="_blank" class="btn btn-secondary" rel="noopener">
+              <span data-i18n="cta.cv">Download CV</span>
+              <i class="fas fa-download" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <!-- hero social -->
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/in/ahmed-khaled-negm" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Ahmed-Negm44" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:ahmed.khaled.negm3@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-wrapper">
+            <div class="profile-glow"></div>
+            <img src="profile-photo.jpg" alt="Profile photo" class="profile-image"/ loading=\"lazy\" decoding=\"async\">
+            <div class="profile-ring" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-stats reveal">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+          <div class="stat-info">
+            <div class="stat-value">5+</div>
+            <div class="stat-label" data-i18n="stats.skills">Tech Skills</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-project-diagram" aria-hidden="true"></i></div>
+          <div class="stat-info">
+            <div class="stat-value">2+</div>
+            <div class="stat-label" data-i18n="stats.projects">Projects</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="mouse"><div class="wheel"></div></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="about.label">Get to know me</span>
+        <h2 class="section-title" data-i18n="about.title">About Me</h2>
+      </div>
+
+      <div class="about-content">
+        <div class="about-main reveal">
+          <p class="lead" data-i18n="about.lead">
+            I'm a passionate Junior Data Analyst with a strong foundation in Computer Science and a keen eye for uncovering insights hidden within data.
+          </p>
+          <p data-i18n="about.p1">
+            Currently pursuing my Bachelor's degree in Computer Science at Obour Higher Institute (expected 2026)...
+          </p>
+          <p data-i18n="about.p2">
+            Through practical experience in HR analytics roles at GDG and Vital...
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item"><i class="fas fa-chart-line" aria-hidden="true"></i><span data-i18n="about.h1">Data-driven decision making</span></div>
+            <div class="highlight-item"><i class="fas fa-chart-bar" aria-hidden="true"></i><span data-i18n="about.h2">Interactive dashboard creation</span></div>
+            <div class="highlight-item"><i class="fas fa-calculator" aria-hidden="true"></i><span data-i18n="about.h3">Statistical analysis & EDA</span></div>
+            <div class="highlight-item"><i class="fas fa-database" aria-hidden="true"></i><span data-i18n="about.h4">ETL process optimization</span></div>
+          </div>
+        </div>
+
+        <div class="about-info reveal">
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+            <div class="info-content">
+              <h4 data-i18n="about.education">Education</h4>
+              <p data-i18n="about.degree">Bachelor's in Computer Science</p>
+              <p class="text-muted">Obour Higher Institute</p>
+              <p class="text-muted" data-i18n="about.expected">Expected: 2026</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+            <div class="info-content">
+              <h4 data-i18n="about.location.title">Location</h4>
+              <p>Zagazig, Sharkia, Egypt</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-language" aria-hidden="true"></i></div>
+            <div class="info-content">
+              <h4 data-i18n="about.languages.title">Languages</h4>
+              <p data-i18n="about.languages.ar">Arabic (Native)</p>
+              <p data-i18n="about.languages.en">English (Professional)</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-heart" aria-hidden="true"></i></div>
+            <div class="info-content">
+              <h4 data-i18n="about.interests.title">Interests</h4>
+              <p data-i18n="about.interests.text">Data Storytelling, Business Intelligence, Machine Learning</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="skills.label">What I'm good at</span>
+        <h2 class="section-title" data-i18n="skills.title">Technical Skills</h2>
+      </div>
+
+      <div class="skills-content">
+        <div class="skills-category reveal">
+          <h3 data-i18n="skills.cat1">Programming & Analysis</h3>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fab fa-python" aria-hidden="true"></i>Python</span>
+              <span class="skill-level">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+            <p class="skill-desc">Pandas, NumPy</p>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fas fa-database" aria-hidden="true"></i>SQL</span>
+              <span class="skill-level">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+            <p class="skill-desc" data-i18n="skills.sql">Database Querying & Design</p>
+          </div>
+        </div>
+
+        <div class="skills-category reveal">
+          <h3 data-i18n="skills.cat2">Data Visualization</h3>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fas fa-chart-line" aria-hidden="true"></i>Power BI</span>
+              <span class="skill-level">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+            <p class="skill-desc" data-i18n="skills.pbi">Interactive Dashboards</p>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fas fa-chart-area" aria-hidden="true"></i>Python Visualization</span>
+              <span class="skill-level">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+            <p class="skill-desc">Matplotlib, Seaborn</p>
+          </div>
+        </div>
+
+        <div class="skills-category reveal">
+          <h3 data-i18n="skills.cat3">Spreadsheets & Tools</h3>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fas fa-file-excel" aria-hidden="true"></i>Excel</span>
+              <span class="skill-level">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+            <p class="skill-desc" data-i18n="skills.excel">Power Pivot, Power Query, VLOOKUP</p>
+          </div>
+        </div>
+
+        <!-- ===== Core Competencies changed to Cards Grid ===== -->
+        <div class="core-competencies reveal">
+          <h3 data-i18n="skills.core">Core Competencies</h3>
+
+          <ul class="skills-grid" role="list">
+            <!-- Row 1 -->
+            <li class="skill-card" tabindex="0" aria-label="Data Cleaning">
+              <div class="skill-card__icon"><i class="fas fa-broom" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label" data-i18n="skills.tags.clean">Data Cleaning</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="EDA">
+              <div class="skill-card__icon"><i class="fas fa-flask" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label" data-i18n="skills.tags.eda">EDA</h4>
+            </li>
+           
+            <li class="skill-card" tabindex="0" aria-label="Inferential Statistics">
+              <div class="skill-card__icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Inferential Statistics</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="KPI & Metric Design">
+              <div class="skill-card__icon"><i class="fas fa-bullseye" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">KPI &amp; Metric Design</h4>
+            </li>
+
+            <!-- Row 2 -->
+            <li class="skill-card" tabindex="0" aria-label="Insight Generation">
+              <div class="skill-card__icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Insight Generation</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Data Storytelling">
+              <div class="skill-card__icon"><i class="fas fa-person-chalkboard" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Data Storytelling</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Python">
+              <div class="skill-card__icon"><i class="fab fa-python" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Python</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="SQL">
+              <div class="skill-card__icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">SQL</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Excel">
+              <div class="skill-card__icon"><i class="fas fa-file-excel" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Excel</h4>
+            </li>
+
+            <!-- Row 3 -->
+            <li class="skill-card" tabindex="0" aria-label="ETL Processes">
+              <div class="skill-card__icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label" data-i18n="skills.tags.etl">ETL Processes</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Power BI">
+              <div class="skill-card__icon"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Power BI</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="A/B Testing">
+              <div class="skill-card__icon"><i class="fas fa-vials" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">A/B Testing</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Clustering Analysis">
+              <div class="skill-card__icon"><i class="fas fa-object-group" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Clustering Analysis</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Data Modeling (ERD)">
+              <div class="skill-card__icon"><i class="fas fa-project-diagram" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Data Modeling (ERD)</h4>
+            </li>
+
+            <!-- Row 4 -->
+            <li class="skill-card" tabindex="0" aria-label="Query Optimization">
+              <div class="skill-card__icon"><i class="fas fa-magnifying-glass-chart" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Query Optimization</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Git & GitHub">
+              <div class="skill-card__icon"><i class="fab fa-github" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Git &amp; GitHub</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Google Sheets">
+              <div class="skill-card__icon"><i class="fas fa-table" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Google Sheets</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="AWS (S3, QuickSight)">
+              <div class="skill-card__icon"><i class="fab fa-aws" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">AWS (S3, QuickSight)</h4>
+            </li>
+            <li class="skill-card" tabindex="0" aria-label="Web Scraping">
+              <div class="skill-card__icon"><i class="fas fa-spider" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Web Scraping</h4>
+            </li>
+
+            <!-- Row 5 -->
+            <li class="skill-card" tabindex="0" aria-label="Machine Learning">
+              <div class="skill-card__icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
+              <h4 class="skill-card__label">Machine Learning</h4>
+            </li>
+          </ul>
+        </div>
+        <!-- ===== /Core Competencies ===== -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="projects.label">My work</span>
+        <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">SQL</span>
+            </div>
+          </div>
+          <h3>Sales Data Analysis Project</h3>
+          <p class="project-desc" data-i18n="projects.p1">
+            Comprehensive analysis of sales data using Python for preprocessing and Power BI for visualization…
+          </p>
+          <div class="project-highlights">
+            <div class="highlight"><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="projects.h.clean">Data cleaning & preprocessing</span></div>
+            <div class="highlight"><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="projects.h.eda">Exploratory data analysis</span></div>
+            <div class="highlight"><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="projects.h.dash">Interactive dashboards</span></div>
+            <div class="highlight"><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="projects.h.insights">Business insights delivery</span></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-users" aria-hidden="true"></i></div>
+            <div class="project-tech">
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">Power BI</span>
+            </div>
+          </div>
+          <h3>Customer Data Analysis Project</h3>
+          <p class="project-desc" data-i18n="projects.p2">
+            In-depth customer behavior analysis utilizing SQL and Power BI…
+          </p>
+          <div class="project-highlights">
+            <div class="highlight"><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="projects.h.sql">SQL query optimization</span></div>
+            <div class="highlight"><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="projects.h.seg">Customer segmentation</span></div>
+            <div class="highlight"><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="projects.h.extract">Insight extraction</span></div>
+            <div class="highlight"><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="projects.h.story">Visual storytelling</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="exp.label">My journey</span>
+        <h2 class="section-title" data-i18n="exp.title">Practical Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">2024 – 2025</div>
+          <div class="timeline-content">
+            <div class="timeline-card">
+              <h3>HR Core-Team</h3>
+              <h4>Google Developer Group (GDG) Obour Institute</h4>
+              <ul class="timeline-list">
+                <li data-i18n="exp.gdg.l1">Assisted in organizing events and managing participant data</li>
+                <li data-i18n="exp.gdg.l2">Coordinated with teams and improved communication workflows</li>
+              </ul>
+              <a href="https://drive.google.com/file/d/1M3Xw-QEN8TjdkYhHqdQ0ZZgYU1h-BXYY/view" target="_blank" class="certificate-btn" rel="noopener">
+                <i class="fas fa-certificate" aria-hidden="true"></i><span data-i18n="exp.viewCert">View Certificate</span><i class="fas fa-external-link-alt" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-date">Oct 2024 – Jan 2025</div>
+          <div class="timeline-content">
+            <div class="timeline-card">
+              <h3>HR Performance Analyst</h3>
+              <h4>Vital</h4>
+              <ul class="timeline-list">
+                <li data-i18n="exp.vital.l1">Tracked and analyzed employee performance metrics</li>
+                <li data-i18n="exp.vital.l2">Prepared performance reports for management</li>
+                <li data-i18n="exp.vital.l3">Optimized tracking systems using advanced Excel</li>
+              </ul>
+              <a href="https://drive.google.com/file/d/1hNXVCwq-ijnRMRbOWY2OYGAbSr29erGD/view?usp=sharing" target="_blank" class="certificate-btn" rel="noopener">
+                <i class="fas fa-certificate" aria-hidden="true"></i><span data-i18n="exp.viewCert">View Certificate</span><i class="fas fa-external-link-alt" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="certifications" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="certs.label">Continuous learning</span>
+        <h2 class="section-title" data-i18n="certs.title">Courses & Certifications</h2>
+      </div>
+
+      <div class="certifications-grid">
+
+             <!-- Google Data Analytics Professional Certificate -->
+
+        <div class="cert-card reveal">
+    <div class="cert-icon"><i class="fab fa-google" aria-hidden="true"></i></div>
+    <h3>Google Data Analytics Professional Certificate</h3>
+    <p class="cert-provider">Coursera</p>
+    <p class="cert-desc">
+      Eight‑course program covering the full DA lifecycle: problem framing, spreadsheets, SQL, data cleaning,
+      visualization, and case‑study storytelling with stakeholder‑ready insights.
+    </p>
+    <a href="https://drive.google.com/file/d/1RI_LsP_SsswCxhLQOVEnFpmMJnxVnJpQ/view?usp=drive_link"
+       target="_blank" class="certificate-btn" rel="noopener">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <span data-i18n="exp.viewCert">View Certificate</span>
+      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    </a>
+  </div>
+
+     <!-- Business Analysis & Process Management -->
+     
+  <div class="cert-card reveal">
+    <div class="cert-icon"><i class="fas fa-award" aria-hidden="true"></i></div>
+    <h3>Business Analysis &amp; Process Management</h3>
+    <p class="cert-provider">Coursera — Project Certificate</p>
+    <p class="cert-desc">
+      Covered core BA concepts: requirements elicitation, stakeholder mapping, and process mapping (SIPOC, BPMN),
+      with a capstone on streamlining business processes and measurable impact reporting.
+    </p>
+    <a href="https://drive.google.com/file/d/1pKI2PUV1kXGiV_HZFGbq3EaEleSxOaSV/view?usp=drive_link"
+       target="_blank" class="certificate-btn" rel="noopener">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <span data-i18n="exp.viewCert">View Certificate</span>
+      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <!-- #2 Advanced Data Analysis Workshop — Data Pill -->
+  <div class="cert-card reveal">
+    <div class="cert-icon"><i class="fas fa-flask" aria-hidden="true"></i></div>
+    <h3>Advanced Data Analysis Workshop</h3>
+    <p class="cert-provider">Data Pill</p>
+    <p class="cert-desc">
+      Hands‑on workshop (≈50 hours): exploratory data analysis, cleaning pipelines, visualization best practices,
+      and mini‑project assessment (score: 90%) using Python, Pandas, and Seaborn.
+    </p>
+    <a href="https://drive.google.com/file/d/1bUbqq0jOzXoR8hWZ-uyrUGQsgMW9i8PL/view?usp=sharing"
+       target="_blank" class="certificate-btn" rel="noopener">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <span data-i18n="exp.viewCert">View Certificate</span>
+      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  
+  <!-- #4 Database Fundamentals — MaharaTech/ITI -->
+  <div class="cert-card reveal">
+    <div class="cert-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+    <h3>Database Fundamentals</h3>
+    <p class="cert-provider">MaharaTech / ITI</p>
+    <p class="cert-desc">
+      Relational modeling (ERD), normalization up to 3NF, SQL basics to joins & aggregations,
+      indexing and simple query optimization for analytics workloads.
+    </p>
+    <a href="https://drive.google.com/file/d/1-zM4egVN8vOJaqoFI-urVO39qFhiAa4Q/view?usp=drive_link"
+       target="_blank" class="certificate-btn" rel="noopener">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <span data-i18n="exp.viewCert">View Certificate</span>
+      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <!-- #6 Data Analysis Using Excel — eYouth Business -->
+  <div class="cert-card reveal">
+    <div class="cert-icon"><i class="fas fa-file-excel" aria-hidden="true"></i></div>
+    <h3>Data Analysis Using Excel</h3>
+    <p class="cert-provider">eYouth Business</p>
+    <p class="cert-desc">
+      Practical track on spreadsheet analytics: cleaning data, lookups &amp; text functions,
+      pivot tables, charts &amp; dashboards, plus best practices for reporting insights to stakeholders.
+    </p>
+    <a href="https://drive.google.com/file/d/1wqmCvjL79xpYpw3-cS8GNkRs5ZAVSFtB/view?usp=drive_link"
+       target="_blank" class="certificate-btn" rel="noopener">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <span data-i18n="exp.viewCert">View Certificate</span>
+      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <!-- #5 Innovative Leadership & Strategic Thinking — Vital -->
+  <div class="cert-card reveal">
+    <div class="cert-icon"><i class="fas fa-user-tie" aria-hidden="true"></i></div>
+    <h3>Innovative Leadership &amp; Strategic Thinking</h3>
+    <p class="cert-provider">Vital</p>
+    <p class="cert-desc">
+      Soft‑skills program focused on goal alignment, strategic planning, and communication frameworks;
+      completed with performance score (Total: 86%) and applied projects.
+    </p>
+    <a href="https://drive.google.com/file/d/1OZsLutHEbI9d2Xg9U2m3-d3I5fBpkFZk/view?usp=drive_link"
+       target="_blank" class="certificate-btn" rel="noopener">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <span data-i18n="exp.viewCert">View Certificate</span>
+      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    </a>
+  </div>
+
+ 
+
+  <!-- #7 Freelancing Skills Program — ITIDA & eYouth -->
+  <div class="cert-card reveal">
+    <div class="cert-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
+    <h3>Freelancing Skills Program</h3>
+    <p class="cert-provider">ITIDA &amp; eYouth</p>
+    <p class="cert-desc">
+      Three‑month program covering client communication, proposal writing, pricing, portfolio building,
+      and delivery workflows—graduated with the required skills to start freelancing.
+    </p>
+    <a href="https://drive.google.com/file/d/1Y_BxX08yUobEXn9yWX711dm0hxZ3OCOD/view?usp=drive_link"
+       target="_blank" class="certificate-btn" rel="noopener">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <span data-i18n="exp.viewCert">View Certificate</span>
+      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    </a>
+  </div> 
+
+  <!-- #8 Certificate of Attendance — Huawei HIRE6 -->
+  <div class="cert-card reveal">
+    <div class="cert-icon"><i class="fas fa-id-badge" aria-hidden="true"></i></div>
+    <h3>Certificate of Attendance — HUAWEI HIRE6</h3>
+    <p class="cert-provider">Huawei &amp; ITB Recruitment Expo (Oct 2025)</p>
+    <p class="cert-desc">
+      Recognition of attendance and active participation at the HUAWEI HIRE6 Recruitment Expo,
+      engaging with sessions and activities that support Egypt’s digital future and talent ecosystem.
+    </p>
+    <a href="https://drive.google.com/file/d/10w220nDSt-_X1WODSSrIi2YFuJDGf-ET/view?usp=drive_link"
+       target="_blank" class="certificate-btn" rel="noopener">
+      <i class="fas fa-certificate" aria-hidden="true"></i>
+      <span data-i18n="exp.viewCert">View Certificate</span>
+      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    </a>
+  </div>
+</div>
+  
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="contact.label">Get in touch</span>
+        <h2 class="section-title" data-i18n="contact.title">Let's Connect</h2>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+            <div class="contact-details">
+              <h4 data-i18n="contact.email">Email</h4>
+              <a href="mailto:ahmed.khaled.negm3@gmail.com">ahmed.khaled.negm3@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+            <div class="contact-details">
+              <h4 data-i18n="contact.phone">Phone</h4>
+              <a href="tel:+201040968798">+20 10 40968798</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+            <div class="contact-details">
+              <h4 data-i18n="contact.loc">Location</h4>
+              <p>Zagazig, Sharkia, Egypt</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-buttons reveal">
+          <a href="https://wa.me/message/JWTX73YPVVEYG1" target="_blank" class="contact-btn whatsapp" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a>
+          <a href="https://www.linkedin.com/in/ahmed-khaled-negm" target="_blank" class="contact-btn linkedin" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a>
+          <a href="https://github.com/Ahmed-Negm44" target="_blank" class="contact-btn github" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a>
+          <a href="mailto:ahmed.khaled.negm3@gmail.com" class="contact-btn email"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a>
+          <a href="https://drive.google.com/file/d/1SmQ5RJDfKtZ2K2lE3GbtdsGUV1HGzGEP/view" target="_blank" class="contact-btn cv" rel="noopener"><i class="fas fa-file-download" aria-hidden="true"></i><span data-i18n="cta.cv">Download CV</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>© 2025 Ahmed Khaled Negm. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/ahmed-khaled-negm" target="_blank" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Ahmed-Negm44" target="_blank" aria-label="GitHub" rel="noopener"><i class="fab fa-github"></i></a>
+          <a href="mailto:ahmed.khaled.negm3@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- Main Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
